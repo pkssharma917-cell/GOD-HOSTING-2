@@ -37,11 +37,11 @@ def keep_alive():
     print("Flask Keep-Alive server started.")
 
 # --- Configuration from ENV ---
-TOKEN = '9227891298:AAFUKEKot4-tdgj-vZmx0M2yJxN7QZGyjJ8'
+TOKEN = '9128140200:AAEpX8F3hT0pCCilvQPttTRdWP1glFaG3Bw'
 OWNER_ID = 8211125995
 ADMIN_ID = 8211125995
 YOUR_USERNAME = '@GOD_COMEBACK_OWNER'
-UPDATE_CHANNEL = 'https://t.me/+Zs7vYi7tQec0ZTQ1'
+UPDATE_CHANNEL = 'https://t.me/OTP_BYPASS7'
 
 # Folder setup
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
